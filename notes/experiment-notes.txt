@@ -1,0 +1,1 @@
+Synthetic run 001: four samples gave mean 2.5. Consider using the full input collection for a later experiment.
